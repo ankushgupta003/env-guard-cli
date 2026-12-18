@@ -1,5 +1,5 @@
 {
-  "name": "env-guard-cli",
+  "name": "@ankush.gupta/env-guard",
   "version": "1.0.0",
   "description": "Zero-dependency environment variable validator and CLI tool",
   "keywords": [
@@ -18,8 +18,7 @@
     "node": ">=20"
   },
   "bin": {
-    "env-guard": "./dist/cli.js",
-    "env-guard-cli": "./dist/cli.js"
+    "env-guard": "dist/cli.js"
   },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

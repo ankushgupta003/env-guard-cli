@@ -1,11 +1,11 @@
-# env-guard-cli
+# @ankush.gupta/env-guard
 
 Zero-dependency Node.js environment variable validator and CLI that checks `process.env` and `.env` files against `.env.example`.
 
 ## CLI Quickstart
 
 ```bash
-npx env-guard
+npx @ankush.gupta/env-guard
 ```
 
 ### Flags
@@ -31,7 +31,7 @@ DEBUG=false
 ## Programmatic Usage
 
 ```ts
-import { guardEnv } from 'env-guard-cli';
+import { guardEnv } from '@ankush.gupta/env-guard';
 
 guardEnv({
   strict: true,
